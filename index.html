@@ -76,7 +76,10 @@ dl div::after{left:auto;right:14px}
 dt{font:400 2rem Pacifico,cursive;color:#c4121b}
 dd{font-weight:800;font-size:1.4rem;line-height:1.35}
 #reloj{gap:4px}
-#reloj div,#reloj div:nth-child(n){aspect-ratio:10/9;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 0 8px;line-height:1.1;border-radius:0;box-shadow:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Cpath d='M50 87C20 66 3 48 3 27C3 13 14 3 27 3c10 0 19 6 23 14C54 9 63 3 73 3c14 0 24 10 24 24c0 21-17 39-47 60z' fill='%23d5141d' stroke='white' stroke-width='4'/%3E%3C/svg%3E") center/contain no-repeat;animation:late 1s infinite}
+#reloj div,#reloj div:nth-child(n){aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0;line-height:1.1;background:#000;border:3px solid #e3262f;border-radius:16px;box-shadow:none;animation:late 1s infinite}
+/* TU DISEÑO DEL CONTADOR: reloj.png */
+body.mireloj #reloj div:nth-child(n){background:url('reloj.png') center/contain no-repeat;border:0;border-radius:0;text-shadow:0 0 4px #000,0 0 4px #000}
+.f{bottom:-160px;width:70px;height:auto}
 #reloj b{font-size:clamp(1.2rem,6vw,2rem)}
 </style>
 </head>
@@ -105,6 +108,10 @@ dd{font-weight:800;font-size:1.4rem;line-height:1.35}
 <p id="aviso" aria-live="polite"></p>
 </main>
 <script>
+// reloj.png = forma del contador; flotante.png = figura que sube por el fondo
+const molde=new Image();molde.onload=()=>document.body.classList.add('mireloj');molde.src='reloj.png';
+const figura=new Image();figura.onload=()=>{for(let i=0;i<14;i++){const e=figura.cloneNode();e.className='f';e.alt='';
+e.style.left=(i*37%90)+'vw';e.style.animationDuration=(10+i%6*2)+'s';e.style.animationDelay=(-i*1.6)+'s';document.body.appendChild(e)}};figura.src='flotante.png';
 const fiesta=new Date('2027-02-13T17:00:00+01:00');
 function contar(){const s=Math.max(0,Math.floor((fiesta-Date.now())/1000));
 document.getElementById('reloj').innerHTML=[[s/86400,'días'],[s/3600%24,'horas'],[s/60%60,'min'],[s%60,'seg']].map(([v,t])=>`<div><b>${Math.floor(v)}</b>${t}</div>`).join('')}
