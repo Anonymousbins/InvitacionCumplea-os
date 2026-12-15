@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Amira cumple 3 años</title>
-<meta name="claude:search" content="Invitación animada al cumpleaños número 3 de Amira, con globos, corazones y una tarta con velas. Los invitados confirman su asistencia por WhatsApp.">
+<meta name="claude:search" content="Invitación animada al cumpleaños número 3 de Amira, en rojo y negro, con carta animada, video, contador y una tarta con velas. Los invitados confirman su asistencia por WhatsApp.">
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
 <style>
-:root{box-sizing:border-box;color-scheme:light;--bg:#ffaecb;--card:#ffe3ee;--ink:#4b2352;--pink:#e0437f;--lila:#f27aa8;--menta:#ff6fa5;--sol:#ffc857;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+:root{box-sizing:border-box;color-scheme:dark;--bg:#b3141c;--card:#170c0e;--ink:#ffffff;--pink:#ff4a50;--lila:#e3262f;--menta:#111111;--sol:#ffc857;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
 *{box-sizing:inherit;margin:0}
 body{background:var(--bg);color:var(--ink);font:500 17px/1.5 Nunito,sans-serif;text-align:center;padding:16px 8px;overflow-x:hidden}
 main{position:relative;z-index:1;max-width:680px;margin:auto;background:var(--card);border-radius:48px;padding:56px 22px 28px;border:6px solid var(--lila)}
@@ -22,7 +22,7 @@ dt{color:var(--pink);font-weight:800}
 #foto video{display:block;width:100%}
 h2{font:400 1.6rem Pacifico,cursive;margin:22px 0 10px}
 input,select{width:100%;font:inherit;padding:12px;margin-bottom:10px;border-radius:14px;border:2px solid var(--lila);background:var(--card);color:var(--ink)}
-button{width:100%;font:800 1.05rem Nunito,sans-serif;padding:15px;border:0;border-radius:40px;color:#fff;background:#c42a66;cursor:pointer}
+button{width:100%;font:800 1.05rem Nunito,sans-serif;padding:15px;border:0;border-radius:40px;color:#fff;background:#c4121b;cursor:pointer}
 button.no{background:none;color:var(--ink);text-decoration:underline;font-size:.95rem}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
 #aviso{min-height:1.5em;font-weight:800}
@@ -35,7 +35,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 @keyframes llama{to{transform:scale(.8,1.2)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.f{display:none}}
 #portada{position:fixed;inset:0;z-index:5;display:grid;place-content:center;justify-items:center;gap:34px;background:var(--bg);perspective:1000px}
-#carta{position:relative;width:min(330px,78vw,48vh);aspect-ratio:3/4;padding:0;border-radius:18px;background:var(--card);border:6px solid #fff;box-shadow:14px 22px 30px #9b265055;transform-style:preserve-3d;animation:flota 4s ease-in-out infinite}
+#carta{position:relative;width:min(330px,78vw,48vh);aspect-ratio:3/4;padding:0;border-radius:18px;background:var(--card);border:6px solid #fff;box-shadow:14px 22px 30px #00000055;transform-style:preserve-3d;animation:flota 4s ease-in-out infinite}
 #carta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:12px}
 #carta strong{font:400 3.4rem Pacifico,cursive;color:var(--pink)}
 #lazo{position:absolute;width:75%;left:12.5%;top:-38px;transform:translateZ(30px);filter:drop-shadow(0 6px 4px #0003)}
@@ -45,20 +45,45 @@ main.ver{animation:aparece .8s both}
 @keyframes flota{0%,100%{transform:translateY(0) rotateY(-14deg) rotateX(5deg)}50%{transform:translateY(-16px) rotateY(14deg) rotateX(-3deg)}}
 @keyframes abrir{40%{transform:rotateY(180deg) scale(1.1)}to{transform:rotateY(360deg) scale(3.5);opacity:0}}
 @keyframes aparece{from{opacity:0;transform:scale(.6)}}
-h1{text-shadow:1px 1px #c42a66,2px 2px #c42a66,3px 3px #b0225a,4px 4px #b0225a,5px 5px #9b1d4f,8px 12px 14px #0004}
-.edad{text-shadow:1px 2px 0 #fff}
-main{box-shadow:0 10px 0 #e86a9c,0 26px 40px #9b265066}
-.tarta{width:min(340px,90%);filter:drop-shadow(0 12px 10px #9b265044);animation:gira 5s ease-in-out infinite}
+h1{text-shadow:1px 1px #c4121b,2px 2px #c4121b,3px 3px #8f0d14,4px 4px #8f0d14,5px 5px #65080d,8px 12px 14px #0004}
+.edad{text-shadow:1px 2px 0 #000}
+main{box-shadow:0 10px 0 #e3262f,0 26px 40px #00000066}
+.tarta{width:min(340px,90%);filter:drop-shadow(0 12px 10px #00000044);animation:gira 5s ease-in-out infinite}
 #reloj{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px;font-size:.8rem;font-weight:800}
-#reloj div{background:#c42a66;color:#fff;border-radius:14px;padding:8px 2px;box-shadow:0 6px 0 #8c1c49}
+#reloj div{background:#c4121b;color:#fff;border-radius:14px;padding:8px 2px;box-shadow:0 6px 0 #000000}
 #reloj b{display:block;font-size:1.8rem}
 @keyframes gira{0%,100%{transform:perspective(700px) rotateY(-18deg)}50%{transform:perspective(700px) rotateY(18deg) translateY(-8px)}}
+/* FONDO PERSONALIZADO: sube tu imagen como fondo.png */
+body::after{content:"";position:fixed;inset:-4%;z-index:0;pointer-events:none;background:url('fondo.png') center/cover;animation:zoom 14s ease-in-out infinite alternate}
+#portada{background:url('fondo.png') center/cover,var(--bg)}
+#portada p{background:#000c;padding:8px 18px;border-radius:30px;animation:late 1.4s infinite}
+main.ver>*{animation:entra .7s both}
+main.ver>:nth-child(2){animation-delay:.15s}main.ver>:nth-child(3){animation-delay:.3s}main.ver>:nth-child(4){animation-delay:.45s}main.ver>:nth-child(5){animation-delay:.6s}main.ver>:nth-child(n+6){animation-delay:.75s}
+main.ver>.tarta{animation:entra .7s .6s both,gira 5s 1.3s ease-in-out infinite}
+#si{animation:late 1.4s 2s infinite}
+#reloj div{animation:salta 2s ease-in-out infinite}
+#reloj div:nth-child(2){animation-delay:.2s}#reloj div:nth-child(3){animation-delay:.4s}#reloj div:nth-child(4){animation-delay:.6s}
+@keyframes zoom{to{transform:scale(1.08)}}
+@keyframes entra{from{opacity:0;transform:translateY(40px) scale(.8)}}
+@keyframes late{50%{transform:scale(1.05)}}
+@keyframes salta{50%{transform:translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){*,body::after,main.ver>*{animation:none!important}}
+img.tarta[hidden]{display:none}
+dl{gap:18px}
+dl div{position:relative;background:#fff;color:#170c0e;border:4px solid #e3262f;outline:3px solid #000;outline-offset:3px;border-radius:26px;padding:18px 12px;box-shadow:0 10px 18px #0008}
+dl div::before,dl div::after{content:"♥";position:absolute;top:8px;left:14px;color:#e3262f;font-size:1.4rem}
+dl div::after{left:auto;right:14px}
+dt{font:400 2rem Pacifico,cursive;color:#c4121b}
+dd{font-weight:800;font-size:1.4rem;line-height:1.35}
+#reloj{gap:4px}
+#reloj div,#reloj div:nth-child(n){aspect-ratio:10/9;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 0 8px;line-height:1.1;border-radius:0;box-shadow:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Cpath d='M50 87C20 66 3 48 3 27C3 13 14 3 27 3c10 0 19 6 23 14C54 9 63 3 73 3c14 0 24 10 24 24c0 21-17 39-47 60z' fill='%23d5141d' stroke='white' stroke-width='4'/%3E%3C/svg%3E") center/contain no-repeat;animation:late 1s infinite}
+#reloj b{font-size:clamp(1.2rem,6vw,2rem)}
 </style>
 </head>
 <body>
 <div id="portada">
 <button id="carta" aria-label="Abrir la invitación"><strong>Amira</strong><img src="portada.png" alt="" onerror="this.remove()">
-<svg id="lazo" viewBox="0 0 200 110" aria-hidden="true"><g fill="#ff5c9d" stroke="#c42a66" stroke-width="3" stroke-linejoin="round"><path d="M95 52L68 105L84 98L92 108L106 56zM105 52L132 105L116 98L108 108L94 56z"/><path d="M100 48C60 0 12 2 16 42S60 92 100 56zM100 48C140 0 188 2 184 42S140 92 100 56z"/><rect x="83" y="36" width="34" height="34" rx="12"/></g></svg></button>
+<svg id="lazo" viewBox="0 0 200 110" aria-hidden="true"><g fill="#e3161f" stroke="#c4121b" stroke-width="3" stroke-linejoin="round"><path d="M95 52L68 105L84 98L92 108L106 56zM105 52L132 105L116 98L108 108L94 56z"/><path d="M100 48C60 0 12 2 16 42S60 92 100 56zM100 48C140 0 188 2 184 42S140 92 100 56z"/><rect x="83" y="36" width="34" height="34" rx="12"/></g></svg></button>
 <p>Toca la carta para abrirla</p>
 </div>
 <main hidden>
@@ -66,7 +91,8 @@ main{box-shadow:0 10px 0 #e86a9c,0 26px 40px #9b265066}
 <h1>Amira</h1>
 <p class="edad">que cumple 3 añitos!</p>
 <div id="foto"><video src="video.mp4" controls playsinline preload="metadata" onerror="this.parentNode.textContent='Aquí va tu video'"></video></div>
-<svg class="tarta" viewBox="0 0 300 270" role="img" aria-label="Tarta en 3D con tres velas"><defs><linearGradient id="a"><stop stop-color="#d63a78"/><stop offset=".35" stop-color="#ffb3d0"/><stop offset="1" stop-color="#d63a78"/></linearGradient><linearGradient id="b"><stop stop-color="#e85d95"/><stop offset=".35" stop-color="#ffd0e2"/><stop offset="1" stop-color="#e85d95"/></linearGradient></defs><ellipse cx="150" cy="232" rx="145" ry="32" fill="#c42a6655"/><ellipse cx="150" cy="222" rx="140" ry="30" fill="#fff"/><path d="M32 156v62a118 22 0 0 0 236 0v-62z" fill="url(#a)"/><ellipse cx="150" cy="156" rx="118" ry="22" fill="#fff0f6"/><path d="M74 92v58a76 22 0 0 0 152 0v-58z" fill="url(#b)"/><ellipse cx="150" cy="92" rx="76" ry="22" fill="#fff0f6"/><rect x="114" y="42" width="12" height="44" rx="6" fill="url(#a)"/><ellipse class="llama" cx="120" cy="29" rx="7" ry="12" fill="#ffb02e"/><rect x="144" y="42" width="12" height="44" rx="6" fill="url(#a)"/><ellipse class="llama" cx="150" cy="29" rx="7" ry="12" fill="#ffb02e"/><rect x="174" y="42" width="12" height="44" rx="6" fill="url(#a)"/><ellipse class="llama" cx="180" cy="29" rx="7" ry="12" fill="#ffb02e"/></svg>
+<img class="tarta" src="torta.png" alt="Torta de cumpleaños" hidden onload="this.hidden=false;this.nextElementSibling.remove()">
+<svg class="tarta" viewBox="0 0 300 270" role="img" aria-label="Tarta en 3D con tres velas"><defs><linearGradient id="a"><stop stop-color="#8f0d14"/><stop offset=".35" stop-color="#ff5a60"/><stop offset="1" stop-color="#8f0d14"/></linearGradient><linearGradient id="b"><stop stop-color="#000000"/><stop offset=".35" stop-color="#444444"/><stop offset="1" stop-color="#000000"/></linearGradient></defs><ellipse cx="150" cy="232" rx="145" ry="32" fill="#c4121b55"/><ellipse cx="150" cy="222" rx="140" ry="30" fill="#fff"/><path d="M32 156v62a118 22 0 0 0 236 0v-62z" fill="url(#a)"/><ellipse cx="150" cy="156" rx="118" ry="22" fill="#ffffff"/><path d="M74 92v58a76 22 0 0 0 152 0v-58z" fill="url(#b)"/><ellipse cx="150" cy="92" rx="76" ry="22" fill="#ffffff"/><rect x="114" y="42" width="12" height="44" rx="6" fill="url(#a)"/><ellipse class="llama" cx="120" cy="29" rx="7" ry="12" fill="#ffb02e"/><rect x="144" y="42" width="12" height="44" rx="6" fill="url(#a)"/><ellipse class="llama" cx="150" cy="29" rx="7" ry="12" fill="#ffb02e"/><rect x="174" y="42" width="12" height="44" rx="6" fill="url(#a)"/><ellipse class="llama" cx="180" cy="29" rx="7" ry="12" fill="#ffb02e"/></svg>
 <div id="reloj" role="timer" aria-label="Tiempo que falta"></div>
 <dl>
 <div><dt>Cuándo</dt><dd>Sábado 13 de febrero<br>de 17:00 a 20:00</dd></div>
@@ -74,20 +100,11 @@ main{box-shadow:0 10px 0 #e86a9c,0 26px 40px #9b265066}
 </dl>
 <h2>¿Nos acompañas?</h2>
 <input id="nombre" placeholder="Tu nombre" aria-label="Tu nombre">
-<select id="num" aria-label="Cuántas personas asistirán"><option value="1">Iré 1 persona</option><option value="2">Seremos 2</option><option value="3">Seremos 3</option><option value="4">Seremos 4</option><option value="5 o más">Seremos 5 o más</option></select>
 <button id="si">Confirmar por WhatsApp</button>
 <button class="no" id="no">No podré asistir</button>
 <p id="aviso" aria-live="polite"></p>
 </main>
 <script>
-// CAMBIA EL FONDO AQUÍ: 'globos', 'corazones', 'estrellas' o 'confeti'
-const FONDO='globos';
-const colores=['#e0437f','#ff6fa5','#fff','#ffc857'];
-for(let i=0;i<20;i++){const e=document.createElement('span'),c=colores[i%4];e.className='f';
-if(FONDO==='globos'){e.className='f globo';e.style.background=c}
-else if(FONDO==='confeti'){e.style.cssText='width:10px;height:18px;background:'+c}
-else{e.textContent=FONDO==='estrellas'?'★':'♥';e.style.color=c;e.style.fontSize=(18+i)+'px'}
-e.style.left=(i*37%96)+'vw';e.style.animationDuration=(9+i%6*2)+'s';e.style.animationDelay=(-i*1.3)+'s';document.body.appendChild(e)}
 const fiesta=new Date('2027-02-13T17:00:00+01:00');
 function contar(){const s=Math.max(0,Math.floor((fiesta-Date.now())/1000));
 document.getElementById('reloj').innerHTML=[[s/86400,'días'],[s/3600%24,'horas'],[s/60%60,'min'],[s%60,'seg']].map(([v,t])=>`<div><b>${Math.floor(v)}</b>${t}</div>`).join('')}
@@ -95,7 +112,7 @@ contar();setInterval(contar,1000);
 document.getElementById('carta').onclick=function(){this.classList.add('abrir');setTimeout(()=>{document.getElementById('portada').remove();const m=document.querySelector('main');m.hidden=false;m.className='ver';scrollTo(0,0)},850)};
 function enviar(va){const n=document.getElementById('nombre').value.trim(),a=document.getElementById('aviso');
 if(!n){a.textContent='Escribe tu nombre para responder.';document.getElementById('nombre').focus();return}
-const t=va?`¡Hola! Soy ${n}. Confirmo mi asistencia al cumpleaños de Amira el sábado 13/02. Personas: ${document.getElementById('num').value}.`:`¡Hola! Soy ${n}. No podré asistir al cumpleaños de Amira. ¡Que lo pasen muy bien!`;
+const t=va?`¡Hola! Soy ${n}. Confirmo mi asistencia al cumpleaños de Amira el sábado 13/02.`:`¡Hola! Soy ${n}. No podré asistir al cumpleaños de Amira. ¡Que lo pasen muy bien!`;
 const u='https://wa.me/34637056892?text='+encodeURIComponent(t);
 a.innerHTML='Envía el mensaje en WhatsApp. <a target="_blank" rel="noopener">¿No se abrió? Toca aquí</a>';a.querySelector('a').href=u;
 window.open(u,'_blank','noopener')}
